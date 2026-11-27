@@ -1,0 +1,72 @@
+:root {
+  --bg: #0d0f12;
+  --surface: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.12);
+  --text: #f4f4f2;
+  --muted: #a3a7ad;
+  --accent: #1fafc3;
+  --food: #ff8a3d;
+  --night: #9a78ff;
+  --nature: #2fb574;
+  --shop: #f2588e;
+  --stay: #e8b04b;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f6f5f2;
+    --surface: rgba(0, 0, 0, 0.04);
+    --border: rgba(0, 0, 0, 0.1);
+    --text: #16181b;
+    --muted: #5d6167;
+    --accent: #12879a;
+    color-scheme: light;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+a { color: var(--accent); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header.site {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 22px 0;
+}
+.brand {
+  font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 26px;
+  color: var(--text); text-decoration: none; letter-spacing: -0.01em;
+}
+nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 15px; }
+nav a:hover { color: var(--text); }
+h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.2; letter-spacing: -0.01em; }
+h1 { font-size: clamp(36px, 7vw, 56px); margin: 48px 0 16px; }
+h2 { font-size: 28px; margin: 48px 0 12px; }
+h3 { font-size: 20px; margin: 28px 0 8px; }
+.lead { font-size: 20px; color: var(--muted); max-width: 600px; }
+.dots { display: flex; gap: 8px; margin: 28px 0 8px; }
+.dots span { width: 12px; height: 12px; border-radius: 50%; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 22px;
+  padding: 22px 24px; margin: 16px 0;
+}
+.steps { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.steps .card { margin: 0; }
+.steps b { display: block; font-family: "Source Serif 4", Georgia, serif; font-size: 20px; margin-bottom: 4px; }
+.pill {
+  display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+}
+.sms { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 15px; }
+.legal h2 { font-size: 24px; margin-top: 36px; }
+.legal p, .legal li { color: var(--text); }
+.legal .updated { color: var(--muted); }
+footer.site {
+  border-top: 1px solid var(--border); margin-top: 64px; padding: 24px 0 40px;
+  color: var(--muted); font-size: 14px;
+}
+footer.site a { color: var(--muted); margin-right: 16px; }
