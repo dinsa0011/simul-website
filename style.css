@@ -70,3 +70,17 @@ footer.site {
   color: var(--muted); font-size: 14px;
 }
 footer.site a { color: var(--muted); margin-right: 16px; }
+.chat { display: flex; flex-direction: column; gap: 10px; }
+.msg {
+  max-width: 85%; padding: 10px 14px; border-radius: 18px; font-size: 15px; line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.msg .who { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 2px; }
+.msg.me { align-self: flex-end; background: var(--accent); color: #fff; }
+.msg.me .who { color: rgba(255, 255, 255, 0.8); }
+.msg.bot { align-self: flex-start; background: var(--surface); border: 1px solid var(--border); }
+.chat .note { margin: 0 4px; font-size: 14px; color: var(--muted); font-style: italic; }
+.cta { font-size: 20px; margin: 0 0 6px; }
+.cta a { font-weight: 600; white-space: nowrap; }
+.fine { font-size: 14px; color: var(--muted); margin: 0; }
+.card .cta + .fine { margin-bottom: 4px; }
