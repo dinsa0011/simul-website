@@ -4,68 +4,228 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Simul: Travel Together</title>
-  <meta name="description" content="Simul turns the travel videos your friends save on TikTok and Instagram into one shared map, sorted by destination.">
+  <meta name="description" content="Your crew saves TikToks and Reels. Simul pins every place in them on one shared map, sorted by destination, so the group trip plans itself.">
+  <link rel="canonical" href="https://simultravel.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Simul">
+  <meta property="og:title" content="Simul: Travel Together">
+  <meta property="og:description" content="Text a link. Your crew's map does the rest.">
+  <meta property="og:url" content="https://simultravel.com/">
+  <meta property="og:image" content="https://simultravel.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Simul. From scroll to stroll. A dark map with colored pins.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Simul: Travel Together">
+  <meta name="twitter:description" content="Text a link. Your crew's map does the rest.">
+  <meta name="twitter:image" content="https://simultravel.com/og-image.png">
+  <meta name="theme-color" content="#111214">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="waitlist.js" defer></script>
 </head>
-<body>
+<body id="top">
   <div class="wrap">
     <header class="site">
-      <a class="brand" href="/">Simul</a>
-      <nav><a href="#texting">Texting</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+      <a class="brand" href="#top">Simul</a>
+      <nav aria-label="Main"><a href="#how">How it works</a><a href="sms.html">Texting</a></nav>
+      <a class="btn btn-nav" href="#waitlist">Get early access</a>
     </header>
+  </div>
 
-    <main>
-      <div class="dots" aria-hidden="true">
-        <span style="background:var(--food)"></span><span style="background:var(--accent)"></span>
-        <span style="background:var(--night)"></span><span style="background:var(--nature)"></span>
-        <span style="background:var(--shop)"></span><span style="background:var(--stay)"></span>
-      </div>
-      <h1>Save travel videos together.</h1>
-      <p class="lead">Simul turns the TikToks and Reels your friends save into one shared map, sorted by destination, so your group trip plans itself.</p>
-      <p><span class="pill">Coming soon to iPhone and Android</span></p>
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Group trips, planned together</p>
+          <h1>From scroll to stroll.</h1>
+          <p class="lead">Your crew saves TikToks and Reels. Simul pins every place in them on one shared map, sorted by destination, so the trip plans itself and nobody has to keep the list.</p>
 
-      <h2>How it works</h2>
-      <div class="steps">
-        <div class="card"><b>1. Start a crew</b>Make a crew for your friends, family or partner. Everyone joins with your crew code.</div>
-        <div class="card"><b>2. Share a video</b>Share a TikTok, Instagram or YouTube link from the app, or just text it to Simul.</div>
-        <div class="card"><b>3. It's on the map</b>Simul finds the places in the video and pins them on your crew's map, sorted by destination.</div>
-      </div>
+          <form class="waitlist" id="waitlist" novalidate>
+            <div class="waitlist-row">
+              <label class="sr-only" for="email-hero">Email address</label>
+              <input id="email-hero" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+              <div class="hp" aria-hidden="true"><label for="website-hero">Website</label><input id="website-hero" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+              <button class="btn" type="submit">Get early access</button>
+            </div>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="muted small">Free. Coming to iPhone and Android. One email when it's ready.</p>
 
-      <h2 id="texting">Texting Simul</h2>
-      <div class="card">
-        <p><b>No app needed.</b> Anyone in your crew can save places by texting links to Simul's number.</p>
-        <p class="cta">Text <span class="sms">JOIN</span> and your crew's code to <a href="sms:+16518009669">651-800-9669</a>.</p>
-        <p class="fine">Msg frequency varies; we only reply when needed. Msg &amp; data rates may apply. Reply <span class="sms">HELP</span> for help, <span class="sms">STOP</span> to opt out. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
-        <h3>How to join (opt in)</h3>
-        <p>A crew member gives you their crew code. You text <span class="sms">JOIN</span> followed by the code (for example <span class="sms">JOIN MAYA-7Q4KX2</span>) to Simul's number, 651-800-9669. Simul replies asking you to confirm, with links to our Terms and Privacy Policy. Reply <span class="sms">Y</span> (or <span class="sms">YES</span>) within 24 hours to confirm: that's how you agree to receive texts from Simul. Until you confirm, nothing you text is saved and no account is made. After you confirm, you'll get one welcome text.</p>
-        <h3>What texts you'll get</h3>
-        <p>Simul only texts you in reply to something you send: the welcome text when you join, a question when it needs help (like which crew to save a link to), and replies to commands. Simul doesn't send marketing texts. Message frequency varies with how often you text Simul.</p>
-        <h3>Commands</h3>
-        <p><span class="sms">NAME</span> + your first name sets the name your crew sees. <span class="sms">LEAVE</span> leaves a crew. <span class="sms">HELP</span> gets help. <span class="sms">STOP</span> stops all texts; <span class="sms">START</span> turns them back on.</p>
-        <p>Message and data rates may apply. Reply STOP to opt out at any time, or HELP for help. Your phone number is never shown to other crew members, and Simul never sells or shares your number or texting consent with anyone for marketing. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
-        <h3>Example messages</h3>
-        <div class="chat">
-          <div class="msg me"><span class="who">You</span>JOIN MAYA-7Q4KX2</div>
-          <div class="msg bot"><span class="who">Simul</span>Simul: Join Maya's crew? Text travel links here and they land on your crew's map. Msg frequency varies; we only reply when needed. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Terms: simultravel.com/terms.html Privacy: simultravel.com/privacy.html Reply Y to confirm.</div>
-          <div class="msg me"><span class="who">You</span>Y</div>
-          <div class="msg bot"><span class="who">Simul</span>Simul: You joined Maya's crew! Text any TikTok, Instagram or YouTube link here and it lands on your crew's map. Text NAME + your first name so your crew knows who saved it.</div>
-          <p class="note">Later, in two crews, texting a link:</p>
-          <div class="msg me"><span class="who">You</span>https://www.instagram.com/reel/C0abc123xyz/</div>
-          <div class="msg bot"><span class="who">Simul</span>Simul: Which crew should this go to? Reply 1) Family 2) College</div>
+          <div class="crew-box">
+            <p><b>Already have a crew code?</b> <a class="sms-link" href="sms:+16518009669?&amp;body=JOIN%20">Text JOIN to <span class="nowrap">(651) 800-9669</span></a></p>
+            <p class="fine">Msg frequency varies; we only reply when needed. Msg &amp; data rates may apply. Reply <span class="sms">HELP</span> for help, <span class="sms">STOP</span> to opt out. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
+          </div>
         </div>
-        <p><a href="sms.html">Simul Texts: How It Works</a>, with a full example conversation.</p>
+
+        <div class="hero-art">
+          <div class="phone" role="img" aria-label="The Simul app on a phone: a crew map for a Japan trip, March 12 to 20, in 41 days, with colored pins for saved places. A Near you list shows Ichiran Shibuya, saved by Maya and Jordan, 4 minutes away; Shibuya Sky, saved by Sam, 6 minutes; and Nonbei Yokocho, saved by Tasha, 8 minutes.">
+            <div class="phone-screen">
+              <svg class="map" viewBox="0 0 280 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <rect width="280" height="560" fill="#16181d"/>
+                <path d="M-10 410 C 60 380, 120 430, 190 390 S 300 350, 300 340" stroke="#1a2a33" stroke-width="22" fill="none"/>
+                <rect x="24" y="120" width="70" height="58" rx="6" fill="#1a1c22"/>
+                <rect x="150" y="96" width="90" height="70" rx="6" fill="#1a1c22"/>
+                <rect x="40" y="236" width="80" height="64" rx="6" fill="#1a1c22"/>
+                <rect x="176" y="250" width="84" height="54" rx="6" fill="#1a1c22"/>
+                <g stroke="#2c2e36" stroke-linecap="round" fill="none">
+                  <path d="M-10 210 L 300 180" stroke-width="7"/>
+                  <path d="M130 -10 L 110 570" stroke-width="7"/>
+                  <path d="M-10 330 L 300 300" stroke-width="4"/>
+                  <path d="M220 -10 C 200 120, 250 240, 210 570" stroke-width="4"/>
+                  <path d="M40 -10 L 60 570" stroke-width="3"/>
+                  <path d="M-10 90 L 300 70" stroke-width="3"/>
+                </g>
+              </svg>
+              <span class="pin" style="--c:#FF8A3D; left:38%; top:33%"></span>
+              <span class="pin" style="--c:#1FAFC3; left:63%; top:24%"></span>
+              <span class="pin" style="--c:#9A78FF; left:22%; top:46%"></span>
+              <span class="pin" style="--c:#2FB574; left:78%; top:42%"></span>
+              <span class="pin" style="--c:#F2588E; left:50%; top:52%"></span>
+              <span class="pin" style="--c:#E8B04B; left:15%; top:26%"></span>
+              <span class="pin pin-me" style="left:44%; top:41%"></span>
+
+              <div class="trip-card">
+                <div>
+                  <div class="trip-name">Japan</div>
+                  <div class="trip-meta">Mar 12–20 · in 41 days</div>
+                </div>
+                <div class="avatars"><span style="background:#7a4b2a">M</span><span style="background:#2b5f6a">J</span><span style="background:#4f3f86">T</span></div>
+              </div>
+
+              <div class="sheet">
+                <div class="sheet-grab"></div>
+                <div class="sheet-title">Near you</div>
+                <ul>
+                  <li><span class="dot" style="--c:#FF8A3D"></span><span class="place"><b>Ichiran Shibuya</b><small>Saved by Maya and Jordan</small></span><span class="mins">4 min</span></li>
+                  <li><span class="dot" style="--c:#1FAFC3"></span><span class="place"><b>Shibuya Sky</b><small>Saved by Sam</small></span><span class="mins">6 min</span></li>
+                  <li><span class="dot" style="--c:#9A78FF"></span><span class="place"><b>Nonbei Yokocho</b><small>Saved by Tasha</small></span><span class="mins">8 min</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <h2>Contact</h2>
-      <p>Questions or requests: <a href="mailto:hello@simultravel.com">hello@simultravel.com</a></p>
-    </main>
+    <!-- How it works -->
+    <section class="section alt" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">How it works</h2>
+        <div class="grid-3">
+          <div class="card step">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 13.6c2.8 0 5 1.8 5 4.6"/></svg>
+            <h3>Start a crew</h3>
+            <p>Friends, family or your partner. Everyone joins with one code, in the app or by text.</p>
+          </div>
+          <div class="card step">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15V3"/><path d="M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v6.5A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5V12"/></svg>
+            <h3>Share a video</h3>
+            <p>Send a TikTok, Reel or YouTube link from the share button, or just text it to Simul.</p>
+          </div>
+          <div class="card step">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            <h3>It's on the map</h3>
+            <p>Simul finds every place in the video and pins it on your crew's map, sorted by destination.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- Texting (compliance text kept word for word during Phase 1) -->
+    <section class="section" id="texting" aria-labelledby="texting-title">
+      <div class="wrap texting">
+        <div class="texting-intro">
+          <p class="eyebrow">No app needed</p>
+          <h2 id="texting-title">Even the friend who never plans can add to the trip</h2>
+          <a class="btn btn-lg" href="sms:+16518009669?&amp;body=JOIN%20">Text JOIN + code to <span class="nowrap">(651) 800-9669</span></a>
+          <p class="fine">Msg frequency varies; we only reply when needed. Msg &amp; data rates may apply. Reply <span class="sms">HELP</span> for help, <span class="sms">STOP</span> to opt out. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
+        </div>
+
+        <div class="texting-grid">
+          <div class="card texting-details">
+            <p><b>No app needed.</b> Anyone in your crew can save places by texting links to Simul's number.</p>
+            <p class="cta">Text <span class="sms">JOIN</span> and your crew's code to <a href="sms:+16518009669?&amp;body=JOIN%20">651-800-9669</a>.</p>
+            <p class="fine">Msg frequency varies; we only reply when needed. Msg &amp; data rates may apply. Reply <span class="sms">HELP</span> for help, <span class="sms">STOP</span> to opt out. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
+            <h3>How to join (opt in)</h3>
+            <p>A crew member gives you their crew code. You text <span class="sms">JOIN</span> followed by the code (for example <span class="sms">JOIN MAYA-7Q4KX2</span>) to Simul's number, 651-800-9669. Simul replies asking you to confirm, with links to our Terms and Privacy Policy. Reply <span class="sms">Y</span> (or <span class="sms">YES</span>) within 24 hours to confirm: that's how you agree to receive texts from Simul. Until you confirm, nothing you text is saved and no account is made. After you confirm, you'll get one welcome text.</p>
+            <h3>What texts you'll get</h3>
+            <p>Simul only texts you in reply to something you send: the welcome text when you join, a question when it needs help (like which crew to save a link to), and replies to commands. Simul doesn't send marketing texts. Message frequency varies with how often you text Simul.</p>
+            <h3>Commands</h3>
+            <p><span class="sms">NAME</span> + your first name sets the name your crew sees. <span class="sms">LEAVE</span> leaves a crew. <span class="sms">HELP</span> gets help. <span class="sms">STOP</span> stops all texts; <span class="sms">START</span> turns them back on.</p>
+            <p>Message and data rates may apply. Reply STOP to opt out at any time, or HELP for help. Your phone number is never shown to other crew members, and Simul never sells or shares your number or texting consent with anyone for marketing. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+          </div>
+
+          <div class="card texting-example">
+            <h3>Example messages</h3>
+            <div class="chat">
+              <div class="msg me"><span class="who">You</span>JOIN MAYA-7Q4KX2</div>
+              <div class="msg bot"><span class="who">Simul</span>Simul: Join Maya's crew? Text travel links here and they land on your crew's map. Msg frequency varies; we only reply when needed. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Terms: simultravel.com/terms.html Privacy: simultravel.com/privacy.html Reply Y to confirm.</div>
+              <div class="msg me"><span class="who">You</span>Y</div>
+              <div class="msg bot"><span class="who">Simul</span>Simul: You joined Maya's crew! Text any TikTok, Instagram or YouTube link here and it lands on your crew's map. Text NAME + your first name so your crew knows who saved it.</div>
+              <p class="note">Later, in two crews, texting a link:</p>
+              <div class="msg me"><span class="who">You</span>https://www.instagram.com/reel/C0abc123xyz/</div>
+              <div class="msg bot"><span class="who">Simul</span>Simul: Which crew should this go to? Reply 1) Family 2) College</div>
+            </div>
+            <p class="more"><a href="sms.html">Simul Texts: How It Works</a>, with a full example conversation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section alt" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 id="features-title" class="sr-only">Why crews use Simul</h2>
+        <div class="grid-3 features">
+          <div>
+            <h3>Sorted for you</h3>
+            <p>Saves sort themselves into wishlists like Lisbon or Mexico City. Add dates and it becomes a trip.</p>
+          </div>
+          <div>
+            <h3>See who wants what</h3>
+            <p>"Saved by Maya and Jordan." When two friends save the same spot, you know it's a must.</p>
+          </div>
+          <div>
+            <h3>Near you, on the trip</h3>
+            <p>Once you land, the map shows what your crew saved within walking distance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section final" aria-labelledby="final-title">
+      <div class="wrap narrow">
+        <div class="dots" aria-hidden="true">
+          <span style="--c:#FF8A3D"></span><span style="--c:#1FAFC3"></span><span style="--c:#9A78FF"></span>
+          <span style="--c:#2FB574"></span><span style="--c:#F2588E"></span><span style="--c:#E8B04B"></span>
+        </div>
+        <h2 id="final-title">Plan your next trip together.</h2>
+        <p class="lead">Simul is Latin for "together." Be first in when it launches.</p>
+        <form class="waitlist" novalidate>
+          <div class="waitlist-row">
+            <label class="sr-only" for="email-final">Email address</label>
+            <input id="email-final" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+            <div class="hp" aria-hidden="true"><label for="website-final">Website</label><input id="website-final" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+            <button class="btn" type="submit">Get early access</button>
+          </div>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="wrap">
     <footer class="site">
-      <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:hello@simultravel.com">Contact</a>
-      <p>© 2026 Simul. Minnesota, USA.</p>
+      <p>© 2026 Simul · Minnesota, USA</p>
+      <nav aria-label="Footer"><a href="sms.html">Texting</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:hello@simultravel.com">hello@simultravel.com</a></nav>
     </footer>
   </div>
 </body>
