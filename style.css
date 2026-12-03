@@ -242,6 +242,17 @@ main + .wrap footer.site { margin-top: 0; }
 .legal .updated { color: var(--muted); }
 .legal .card .cta { margin-top: 0; }
 
+/* Join page (join.html) */
+.join { max-width: 640px; padding-bottom: 8px; }
+.join .lead { margin: 0 0 28px; }
+.join h2 { font-size: 26px; margin: 40px 0 10px; }
+.join-card { padding: 28px; }
+.join-btn { display: block; width: 100%; text-align: center; padding: 17px 20px; margin-bottom: 14px; }
+.join-code { margin: 16px 0 0; color: var(--text-2); }
+.join-how { margin: 16px 0 0; color: var(--text-2); }
+.join-steps { padding-left: 22px; color: var(--text); }
+.join-steps li { margin-bottom: 8px; }
+
 /* ── Phones and tablets ───────────────────────────────── */
 @media (max-width: 900px) {
   .hero-grid, .texting-grid { grid-template-columns: minmax(0, 1fr); }

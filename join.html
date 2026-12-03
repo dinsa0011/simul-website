@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join a Crew on Simul</title>
+  <meta name="description" content="Join your crew's shared trip map on Simul by text. Save spots from TikTok, Instagram or YouTube just by texting the link.">
+  <!-- Invite links carry a crew code: keep them out of search results, and don't pass the
+       page address (with the code) to any other site. -->
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Simul">
+  <meta property="og:title" content="Join our crew on Simul">
+  <meta property="og:description" content="Save spots from TikTok, Instagram or YouTube to our shared trip map, just by texting the link.">
+  <meta property="og:image" content="https://simultravel.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Simul. From scroll to stroll. A dark map with colored pins.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#111214">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/">Simul</a>
+      <nav aria-label="Main"><a href="/#how">How it works</a><a href="sms.html">Texting</a></nav>
+    </header>
+
+    <main class="join">
+      <!-- With a valid ?c= code, the script below fills in the code. Without one (or without
+           JavaScript), this plain version shows: text JOIN + your crew's code. The code is
+           only read here in the browser; nothing is sent anywhere. -->
+      <p class="eyebrow">Shared trip map</p>
+      <h1 id="join-title">Join your crew on Simul</h1>
+      <p class="lead">Save spots from TikTok, Instagram or YouTube to your crew's shared trip map, just by texting the link.</p>
+
+      <div class="card join-card">
+        <a class="btn btn-lg join-btn" id="join-btn" href="sms:+16518009669?&amp;body=JOIN%20">Text JOIN + your crew's code to <span class="nowrap">(651) 800-9669</span></a>
+        <p class="fine">Msg frequency varies; we only reply when needed. Msg &amp; data rates may apply. Reply <span class="sms">HELP</span> for help, <span class="sms">STOP</span> to opt out. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
+        <p class="join-code" id="join-code" hidden>Your crew code: <span class="sms" id="join-code-text"></span></p>
+        <p class="join-how" id="join-how">Ask your crew for their code (it looks like <span class="sms">MAYA-7Q4KX2</span>), then text <span class="sms">JOIN</span> and the code to <a href="sms:+16518009669?&amp;body=JOIN%20">(651) 800-9669</a>.</p>
+        <p class="add-contact"><a href="simul.vcf">Add Simul to Contacts</a></p>
+      </div>
+
+      <h2>What happens next</h2>
+      <ol class="join-steps">
+        <li>Simul texts back asking you to confirm. Reply <span class="sms">Y</span>.</li>
+        <li>You're in. Share or text any TikTok, Instagram or YouTube link to Simul and its places land on your crew's map.</li>
+      </ol>
+      <p class="more"><a href="sms.html">Simul Texts: How It Works</a></p>
+    </main>
+
+    <footer class="site">
+      <p>© 2026 Simul · Minnesota, USA</p>
+      <nav aria-label="Footer"><a href="sms.html">Texting</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:hello@simultravel.com">hello@simultravel.com</a></nav>
+    </footer>
+  </div>
+
+  <script>
+    // Reads the crew code from ?c= and, only if it has the exact crew code format
+    // (2 to 6 letters, a dash, 6 letters/digits without look-alikes like O, 0, I, 1, L),
+    // fills it into the button. Anything else keeps the plain page. Nothing is stored or sent.
+    (function () {
+      var raw = "";
+      try { raw = new URLSearchParams(location.search).get("c") || ""; } catch (e) { return; }
+      var code = raw.trim().toUpperCase();
+      if (!/^[A-Z]{2,6}-[2-9A-HJKMNP-Z]{6}$/.test(code)) return;
+      var btn = document.getElementById("join-btn");
+      btn.href = "sms:+16518009669?&body=" + encodeURIComponent("JOIN " + code);
+      btn.textContent = "Text JOIN " + code + " to Simul";
+      document.getElementById("join-code-text").textContent = code;
+      document.getElementById("join-code").hidden = false;
+      document.getElementById("join-how").hidden = true;
+    })();
+  </script>
+</body>
+</html>
